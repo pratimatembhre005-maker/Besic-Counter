@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 2</title>
+</head>
+<body>
+    <script>
+   // 1) Ek function banao jo do numbers ko add kare.
+     //function add(a , b){
+       // return a + b;
+        
+    // }
+     //console.log(add(4,6));
+     // output - 10;
+
+    // -------------------------------------------------
+
+    // 2) Ek function banao jo user ka naam input me le aur "Hello <name>" print kare.
+        //Arrow Function
+        //const greetUser = (name) =>{
+           // console.log("Hello " +name);
+       // }
+       // greetUser("Pratima");
+         
+        // Templete lItalele
+      // const greetUser = (name) => console.log(`Hello ${name}`);
+      // let userName = prompt("Enter your name");
+      // greetUser(userName);
+
+       //return 
+      //const greetUser = (name) => {
+    //  return "Hello " + name;
+      //};
+
+    // Function call
+      //let message = greetUser("Pratima");
+    //  console.log(message);
+
+//------------------------------------------------------------
+  
+  // 3) Ek function banao jo kisi number ko square (number * number) kare.
+  // normal function
+   // function square(num){
+    //    return num * num
+   // }
+   // console.log(square(5));
+
+   // Function Expresions
+   //const square = function(num){
+    //return num * num;
+  // }
+  // console.log(square(6));
+
+  // Arrow Functions
+  //const square = (num) => {
+    //return num * num;
+ // }
+ // console.log(square(4));
+
+//-------------------------------------------------------------------
+  
+//4) Ek function banao jo 3 numbers me se largest number return kare.
+//simple if else;
+/*function largest(a, b, c){
+    if(a>= b && a >= c){
+        return a;
+    }else if(b >= a && b >= c){
+        return b;
+    }else{
+        return c;
+    }
+}
+ console.log(largest(10,25,15));
+
+function largest(a , b, c){
+    return Math.max(a, b, c);
+}
+console.log(largest(5, 10, 6));
+
+
+// arrow function
+  const largest = (a, b, c) => {
+    return (a > b && a>c )? a : (b > c ? b : c);
+  }
+ console.log(largest(12, 11 ,34));
+
+ // using Math.max
+ const largest = (a, b, c) => Math.max(a, b, c);
+ console.log(largest(4,88,59));
+  ----------------------------------------------------------------
+
+ // 5) Ek function banao jo check kare ki number even hai ya odd.
+  // arrow method
+  const checkEvenOdd = num => num % 2 ===0 ? "Even": "Odd";
+   console.log(checkEvenOdd(10)); // Even
+   console.log(checkEvenOdd(7));  // Odd
+
+   // normal function;
+   function checkEvenOdd(num) {
+    if (num % 2 === 0) {
+        return "Even";
+    } else {
+        return "Odd";
+    }
+ }
+
+ console.log(checkEvenOdd(15)); // Odd
+  
+------------------------------------------------------------
+ // 6) Ek function banao jo array ka first element return kare.
+ //arrow function
+ const getFirst = arr => arr[0];
+ console.log(getFirst([10, 20, 30]));
+ // normal function
+ function getFirst(arr){
+    return arr[0];
+ }
+ console.log(getFirst(["a", "b","c"]));
+
+ // using array destructuring;
+ const getFirst = ([first]) => first;
+ console.log(getFirst([5,6,7]));
+
+//-----------------------------------------------------------$
+//7) Ek function banao jo array ka last element return kare.
+// Arrow Function
+  const getLast = arr => arr [arr.length-1]
+  console.log(getLast([10, 20, 30]));
+
+// normal function 
+function getLast(arr){
+    return arr[arr.length - 1];
+}
+console.log(getLast(["a", "b","c"]));
+// .slice method 
+const getLast = arr => arr.slice(-1)[0];
+
+console.log(getLast([5, 6, 7])); // 7
+--------------------------------------------------------
+//8) Ek function banao jo kisi string ki length return kare.
+ // arrow function--
+ const getLength = str => str.length;
+ console.log(getLength("Hello"));
+ // normal function;
+ function getLength(str) {
+    return str.length;
+}
+   console.log(getLength("JavaScript")); // 10
+   
+   //--------------------------------------------------------------
+   //9) Ek function banao jo do strings ko join kare.
+   //normal function 
+   function getJoin(str1, str2){
+    return str1 + str2;
+   }
+   console.log(getJoin("Hello" ,"World"));
+   
+   //arrow function;
+   const joinStrings = (str1, str2) => str1 + str2;
+
+    console.log(joinStrings("Hello ", "World")); // Hello World
+     // Templete Literal
+    const joinStrings = (str1, str2) => `${str1}${str2}`;
+
+    console.log(joinStrings("Good ", "Morning")); // Good Morning
+    // normal function
+    function joinStrings(str1, str2) {
+    return str1 + str2;
+}
+
+console.log(joinStrings("Hi ", "Pratima")); // Hi Pratima
+    */
+   // --------------------------------------------------------------
+   // 10) Ek function banao jo check kare ki given string me letter 'a' present hai ya nahi.
+   //arrow function;
+   const hasA = str => str.includes('a');
+
+  console.log(hasA("apple"));  // true
+  console.log(hasA("hello"));  // false
+
+    </script>
+</body>
+</html>

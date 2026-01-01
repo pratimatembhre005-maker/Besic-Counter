@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <script>
+    // count number of elements in an array
+    
+        function countNumber(arr){
+                     let count = 0;
+                     for(let i in arr){
+                        count++;
+                     } 
+                     return count;
+        }
+                   console.log(`count value :${(countNumber([1,2,3,4,5,6,7,8,9]))}`);
+                  
+
+                   // print all the names in an array
+                  function name(names){
+                  names.forEach(names => console.log(names));
+
+                   }
+                 console.log(name (["pratima","priya","mansi"]));
+                   
+                 let obj = {
+                    name : "Pratima",
+                    age : 20,
+                    city : "Balaghat",
+                 } 
+                 function func(student){
+                    console.log(`name is ${student.name},age is ${student.age}`);
+                 }
+                   func(obj);
+                  
+                   // square of array elements
+                  let arr1 = [10,20,30,40];
+                  let squre = arr.map(n => console.log(n*2));
+                  console.log(squre);
+                
+                    // filter even numbers from an array
+                 function evenNumber(numbers){
+                    return numbers.filter(n => n%2==0);
+                    
+                 }
+                 console.log(evenNumber([1,2,3,4,5,6,7,8,9,10]));
+                   
+                    // find first number greater than 25
+                   let arr = [10,20,30,40,50];
+                   let number = arr.find(n => n > 25);
+                   console.log(number);
+                     
+
+                let employees = [
+                    {name :"Ram",salary:5000,department:"IT"},
+                    {name:"Sam",salary:6000,department:"HR"},
+                    {name:"Sita",salary:7000,deparment:"Finance"},
+                 ];
+                 function  getSalary(employees){
+                    return employees.filter(employee => employee.salary >5500);
+
+                 }
+                 console.log(getSalary(employees));
+
+                 let key = [
+                   {name:"Pen",price:10},
+                   {name:"book",price:20},
+                   {name:"pencil",price:5}
+                 ];
+                 function totalPrice(kye){
+                    let total = 0;
+                    key.forEach(function(number){
+                        total = total + number.price;
+                    });
+                       return total;
+                 }
+                    console.log(`Total Price is :${totalPrice(key)}`);
+
+                 // index and value initiali.
+             let arr3 = [10,20,30,40];
+              arr3.forEach(function(value,index){
+                console.log(arr3);
+              });
+             
+                
+   </script>
+</body>
+</html>

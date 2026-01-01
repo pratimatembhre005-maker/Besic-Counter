@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // question 1 :  Shopping Cart Management;
+        const shopingCard = [
+                {name:"Laptop cover",price:100},
+                {name:"i-Phone cover",price:200},
+                {name:"mause cover",price:300},
+                {name:"keyboard cover",price:400},         
+        ]
+
+        function calculateTotalPrice(products) {
+         let total = 0;
+         products.forEach(function(product) {
+         total = total + product.price;
+    });
+            return total;
+        }
+     const totalPrice = calculateTotalPrice(shopingCard);
+     console.log(` Total Cover Price: ${totalPrice}`);
+
+
+     // Question 2: User Profile and Data Transformation
+     const userProfile ={
+        name : "Pratima Tembhere",
+        age : 20,
+        city : "Balaghat"
+     }
+     let getProfileSummary = (user) =>{
+      let userName = userProfile.name;
+      let userAge = userProfile.age;  
+      console.log(`Name :  ${userName}, Age is: ${userAge} year old`);
+  
+     }
+        getProfileSummary(userProfile);
+      
+
+       // Question 3: Product Filtering and Analysis
+         const products = [
+          {name:"Laptop",price:50000,category:"Electronics"},
+          {name:"Shirt",price:1500,category:"Clothing"},
+          {name:"Smartphone",price:30000,category:"Electronics"},
+          {name:"Jeans",price:2000,category:"Clothing"},
+         ];
+            function filterElectronics(products){
+            return products.filter(product => product.category === "Electronics");
+            }
+            const electronicsProducts = filterElectronics (products);
+            console.log("Electronics Products:", electronicsProducts);
+            const electronicsNames = electronicsProducts.map(product => product.name);
+            console.log("Electronics Product Names:", electronicsNames);
+
+            //Question 4: Employee Roster and Validation 
+            const employees = [
+              {name:"Pratima",age:20,department:"IT Engineer"},
+              {name:"Priya",age:22,department:"Home Maker"},
+              {name:"Mansi",age:28,department:"Makeup Artist"},
+            ];
+            function employeeData(employees) {
+            employees.forEach(employee => {
+         if (
+         typeof employee.name !== "string" ||
+         typeof employee.age !== "number" ||
+         typeof employee.department !== "string"
+         ){
+            console.log(`Invalid data for employee: ${employee.name}`);
+            } else {
+            console.log(`Valid data for employee: ${employee.name}`);
+           }
+           });
+           }
+            employeeData(employees); 
+
+
+
+    </script>  
+</body>
+</html>

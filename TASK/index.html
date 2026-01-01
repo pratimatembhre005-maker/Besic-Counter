@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 2 number add ;
+        //function add(a, b){
+           // let result = a + b;
+           // return result;
+        //}
+        //console.log(add(5,8));// output - 13
+
+        //function greet(name){
+           // let msg = "Hello" + name;
+            //console.log(msg);
+        //}
+        //greet("Pratima");
+
+        //function squre(number){
+            //let result = number* number;
+            //return result;
+
+        //}
+        //console.log(squre(10)); // output - 100;
+        
+        /*function largest(a, b, c) {      
+        let num = a;             
+
+        if (b > num) {           
+        num = b;
+       }
+
+        if (c > num) {          
+        num = c;
+        }
+
+       return num;              
+     }
+
+    console.log(largest(10, 30, 20)); // output - 30;
+    */
+
+    //function number(num){
+       // if(num % 2 === 0){
+         // return "Even";
+        //}else{
+            //return "odd"
+       // }
+    //}
+    //console.log(number(10));// output - Even 
+    //console.log(number(10));// output - Odd
+
+    // function FirstElement(arr){
+       // return arr[0];
+   // }
+    //console.log(FirstElement([10,20,30]));
+      
+    //function LastElement(arr){
+        //return arr[arr.length-1];
+    //}
+    //console.log(LastElement([10,20,20,40]));
+
+   // function StringLength(str){
+       // return str.length;
+   // }
+    //console.log(StringLength("PratimaTembhere"));//  output - 15
+
+   //function AddString(str1 , str2){
+       //return str1 + str2;
+  // }
+  // console.log(AddString("Pratima",  "Tembhere")); // Pratima Tembhere
+
+  /*function present(str) {
+  if (str.include("a")) {
+    return "Letter 'a' present hai";
+  } else {
+    return "Letter 'a' present nahi hai";
+  }
+}
+
+console.log(containsA("apple"));   // Output: Letter 'a' present hai
+console.log(containsA("Hello"));   // Output: Letter 'a' present nahi hai
+*/
+
+ // function count(){
+ // for(let i = 1; i<=10; i++){
+  //  console.log(i)
+ // }
+ // }
+  //count(); // output - 1 se 1o tk 
+
+  //function factorial(num){
+   // let result = 1;
+   // for(let i = 1; i<= num; i++){
+       // result = result * i;
+   // }
+   // return result ;
+ // }
+  //console.log(factorial(5)); // output - 125;
+
+ // function table(num){
+  // for(let i = 1; i <= 10; i++){
+  //  console.log(num + " x " + i + " = " + (num * i));
+  // }
+  //}
+ // table(5);
+ //function sumArray(arr) {
+ // let sum = 0;                           
+
+  //for (let i = 0; i < arr.length; i++) { 
+   // sum = sum + arr[i];                  
+  //}
+
+ //// return sum;                           
+//}
+
+//console.log(sumArray([10, 20, 30, 40])); // Output: 100
+
+ /* function Number(num){
+    if(num>0){
+        return "possitive";
+    }if(num<0){
+        return "Negetive";
+    }if(num==0){
+        return "Zero";
+    }
+  }
+  console.log(Number(5));// output Possitive
+  console.log(Number(-5)); // output - Negetive
+  console.log(Number(0)); // output - Zero 
+  */
+   /*function smaller(a,b){
+      if(a < b){
+        return a ;
+      }else{
+        return b;
+      }
+   }
+   console.log(smaller(10, 5));   // Output: 5
+   console.log(smaller(3, 9));    // Output: 3
+  */
+ /* function toUpper(str){
+    return str.toUpperCase();
+  }
+  console.log(toUpper("Hello World")); // HELLO WORLD
+  console.log(toUpper("JavaScript"));// JAVASCRIPT
+
+  function toLower(str){
+    return str.toLowerCase();
+  }
+  console.log(toLower("Hello World")); // output - ;hello world;
+
+  console.log(toLower("JavaScript"));// output - javascript;
+
+    function reverseNumber(num) {
+  let rev = 0;
+
+  while (num > 0) {
+    let digit = num % 10;      
+    rev = rev * 10 + digit;    
+    num = Math.floor(num / 10); 
+  }
+
+  return rev;
+}
+
+console.log(reverseNumber(123)); // Output: 321
+*/
+
+function countElements(arr) {
+  let count = 0;             
+
+  for (let element of arr) { 
+    count++;                 
+  }
+
+  return count;             
+}
+
+console.log(countElements([10, 20, 30, 40])); // Output: 4
+console.log(countElements(["a", "b", "c"]));   // Output: 3
+  
+    </script>
+</body>
+</html>

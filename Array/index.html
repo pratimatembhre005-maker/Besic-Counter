@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       //let obj={
+       // name:"pratima",
+       // age:20,
+        //city:"Balaghat",
+       // country:"India",
+      // }
+          //console.log(obj);
+          //obj.name="riya"
+          //console.log(obj);
+          //obj.age=21
+          //console.log(obj);
+
+      //delete obj.country
+      //console.log(obj);
+      
+     // let obj={
+      //  name:"pratima",
+       // age:20,
+       // city:"Balaghat",
+       // country:"India",
+       // newName:function(){
+          //  console.log(`hello my name is ${this.name}`);
+       // },
+        // nameObject:{
+         // name :"Priya",
+         // age:22,
+         // city:"Balaghat",
+       // }
+      // }
+      // console.log(`this is my object ${obj.nameObject.name}`);
+      // console.log (obj.newName());
+
+      // let =nameObject = {
+       // name : "Pratima",
+        //age:20,
+//city:"Balaghat",
+       //}
+       //for(let key in nameObject){
+       // console.log(`key is ${key} : value is${nameObject[key]}`);
+      // }
+      // let object = {
+        //name : pratima,
+        //age:20,
+       // city:"Balaghat",
+      // }
+       // console.log(object.name(...{},object.age,...object.city));
+
+     /*let arr = [1,2,3,4,5];
+     console.log(`index is a  ${arr[2]}`);
+     let array = ["pratima","priya","mansi"];
+     console.log(`print index :${array[2]}`)
+     //delete example;
+     let fruts = ["apple","banana","mango","orange"];
+     delete fruts[3];
+     console.log(fruts);
+     
+     let fruits = [10,20,30,40,50];
+     delete fruits[4];
+     console.log(fruits);
+       
+       let array = ["pratima","priya","riya","mansi"];
+       array[3] = "neha";
+       console.log(array);
+       
+       let mixArray= [10,20,"pratima",true,40,null,undefined];
+       console.log(mixArray);   
+    
+
+      let fruits = ["banana","apple","mango","orange"];
+      console.log(fruits);
+      console.log(fruits.length);
+    
+
+
+
+      // for in loop
+         let colors = ["Pratima","Mahima","Sapna","Priya","Mansi"];
+         for(let i in colors){
+         console.log(i,(colors[i]))
+        }
+       //for loop;
+        let colors1 = ["Pratima","Mahima","Sapna","Priya","Mansi"];
+        for(i=0;i<=colors1.length;i++){
+        console.log(colors1[i]);
+    }
+    // forEach loop
+     let numbers = [10,20,30,40];
+     numbers.forEach(function(num){
+      console.log(num);
+     });
+
+     let num1 = [10,20,30,40];
+     num1.forEach(function(nums,index){
+      console.log(`index is ${index}, number is ${nums}`);
+     })
+     
+     let num2 =[10,20,30,40];
+     num2.forEach(function(nums){
+      console.log(nums*2);
+     });
+
+     let num3 = [10,15,20,25,30];
+     let arrNew = num3.forEach(function(nums){
+      if(nums%2==0){
+        console.log(`even number is :${nums}`);
+      }else{
+        console.log(`odd the number : ${nums}`);
+      };
+     })
+
+     let num4 = [10,20,30,40];
+     let sum = 0;
+     let arrNew1 = num4.forEach(function(nums){
+      sum = sum +nums;
+     });
+     console.log(`total number is :${sum}`)
+ 
+     let arr = ["Pratima","Priya","Mansi"];
+     arr.forEach(function(nums){
+      console.log(nums);
+     });
+      */
+     // map method 
+      let numbers = [1,2,3,4,5];
+      let mapNumber = numbers.map(function(nums){
+        return nums *2;
+       // console.log(`map numbers : ${mapNumber}`)
+      });
+      console.log(`map numbers : ${mapNumber}`);
+
+      let arr = [10,20,30];
+      let result = arr.map(num=>num+5);
+      console.log(result);
+
+      //combine method forEach and map
+      let numbers1 = [10,20,30];
+      let doubleNumbers = numbers1.map(function(num){
+        return num * 2;
+      });
+      doubleNumbers.forEach(function(value,index){
+        console.log(`index is : ${index}, value is :${value}`)
+      });
+    </script>
+</body>
+</html>

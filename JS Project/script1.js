@@ -1,10 +1,22 @@
+// Counter ki initial value
 let count = 0;
-let counterdisplay = ducument.getElementById=("counter-display");
-function increaseButton(){
+
+// Counter display select karo
+let counterDisplay = document.getElementById("counter-display");
+
+// Increase function
+function increaseButton() {
     count++;
     counterDisplay.innerText = count;
 }
-function decreaseButton(){
+
+// Decrease function
+function decreaseButton() {
     count--;
+    counterDisplay.innerText = count;
+}
+// Reset function
+function resetButton() {
+    count = 0;
     counterDisplay.innerText = count;
 }
